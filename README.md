@@ -105,3 +105,38 @@ resource "aws_route_table_association" "public_assoc" {
 # 🛣 Private Route Table (NAT Route)
 # ---------------------------------------------
 resource "aws_route_table
+
+---
+
+## 📘 What This Code Is
+
+This section showcases my AWS cloud networking skills using **Markdown** for formatting and **Terraform (HCL)** for Infrastructure‑as‑Code.
+
+### 📝 Markdown (GitHub Profile Formatting)
+All headings, badges, lists, and descriptions in this README are written in **Markdown**, which GitHub automatically renders into a clean visual layout.  
+Markdown is used for:
+- Headings (`#`, `##`)
+- Lists (`- item`)
+- Badges (image links)
+- Section dividers (`---`)
+- Code blocks (triple backticks)
+
+### ☁️ Terraform for AWS (Infrastructure as Code)
+The AWS networking example in this profile is written in **Terraform**, using **HCL (HashiCorp Configuration Language)**.  
+Terraform is used to:
+- Build AWS cloud networks (VPCs, subnets, route tables)
+- Automate infrastructure deployments
+- Create repeatable, version‑controlled cloud environments
+- Enforce consistent architecture across dev/stage/prod
+
+### 🔧 AWS Example (Terraform)
+This example demonstrates how to build:
+- VPC  
+- Public + private subnets  
+- Internet Gateway  
+- NAT Gateway  
+- Public + private route tables  
+- Secure routing architecture  
+
+This code highlights my ability to design and automate AWS cloud networking using Infrastructure‑as‑Code.
+
